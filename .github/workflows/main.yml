@@ -11,7 +11,7 @@ jobs:
     runs-on: ubuntu-latest
 
     env:
-     CLANG_URL: "https://android.googlesource.com/platform/prebuilts/clang/host/linux-x86/+archive/refs/heads/main/clang-r614150.tar.gz"
+     CLANG_URL: "https://android.googlesource.com/platform/prebuilts/clang/host/linux-x86/+archive/refs/heads/mirror-goog-main-llvm-toolchain-source/clang-r614150.tar.gz"
      CLANG_DIR: "clang-r614150"
 
     steps:
